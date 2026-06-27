@@ -1,0 +1,15 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="glowGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ec4899" />
+      <stop offset="50%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="256" height="256" rx="56" fill="#050505" />
+  
+  <path d="M128 40C128 88.601 167.399 128 216 128C167.399 128 128 167.399 128 216C128 167.399 88.601 128 40 128C88.601 128 128 88.601 128 40Z" fill="url(#glowGradient)"/>
+  
+  <path d="M128 72C128 102.928 153.072 128 184 128C153.072 128 128 153.072 128 184C128 153.072 102.928 128 72 128C102.928 128 128 102.928 128 72Z" fill="#ffffff" opacity="0.6"/>
+</svg>
